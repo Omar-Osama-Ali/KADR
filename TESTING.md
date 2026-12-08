@@ -1,11 +1,14 @@
 # KADR QA status
 
+## UI/UX refinement status
+The interface styling has been refined across the home, world selection, level selection, in-game HUD, puzzle panels, settings, pause, and completion states. The update adds a documented design-token system, responsive breakpoints for compact phones and short landscape screens, clearer focus states, reduced-motion handling, progressbar semantics, and dialog labels. See `DESIGN_SYSTEM.md`.
+
 ## Automated checks
 No automated test suite has been executed in this delivery environment. Run `npm test` after installing dependencies (Vitest is configured in package.json; add tests as the next QA task).
 
 ## Manual verification checklist
-- [ ] `npm install` completes without dependency errors.
-- [ ] `npm run build` completes without TypeScript or Vite errors.
+- [ ] `npm install` completes without dependency errors (installation timed out in the current delivery environment).
+- [ ] `npm run build` completes without TypeScript or Vite errors (not verifiable until dependencies are installed; a dependency-free parse pass found and corrected malformed JSX in `WorldScene.tsx`).
 - [ ] Home screen and all three world cards render.
 - [ ] World 2 unlocks after completing all five Studio levels.
 - [ ] World 3 unlocks after completing all five Gallery levels.
@@ -14,7 +17,7 @@ No automated test suite has been executed in this delivery environment. Run `npm
 - [ ] Completion state saves after refresh.
 - [ ] Settings and reset confirmation work.
 - [ ] Mobile portrait and landscape layouts have no horizontal overflow.
-- [ ] Keyboard focus is visible and reduced-motion preference is respected.
+- [ ] Keyboard focus is visible and reduced-motion preference is respected (CSS states are implemented; end-to-end keyboard verification remains pending).
 - [ ] Inspect browser console and WebGL performance on a mid-range mobile device.
 
 ## Known limitations to resolve before calling this production-ready

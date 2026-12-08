@@ -32,5 +32,8 @@ Progress is stored in `localStorage` under `kadr-save-v1`. No account, backend, 
 ## Notes
 The dioramas are procedurally constructed from original geometric forms. This first implementation provides the game shell, puzzle interaction layer and 3D world presentation. Some puzzle families currently use structured interaction panels alongside the 3D diorama rather than direct manipulation of individual 3D meshes. The difference-finding interaction is a scene-detail checklist; the two rendered diorama views are not yet authored with distinct per-level visual differences. See `TESTING.md` for verification status and remaining work.
 
+## Interface design
+The refined interface system, color tokens, typography, responsive behavior, and accessibility implementation notes are documented in `DESIGN_SYSTEM.md`.
+
 ## Browser support
 Recent Chromium, Firefox and Safari releases with WebGL support. A device without WebGL may not render the 3D scene.
